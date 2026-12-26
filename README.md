@@ -266,6 +266,8 @@ VF = VI * (1 + taxa)^n + Aporte * [((1 + taxa)^n - 1) / taxa]
 5. Simulador de investimento
 6. Polimento de acessibilidade e responsividade
 
+link: https://lia-money-compass.lovable.app/
+
 - Prints ou pequenos vídeos das interações com a IA;  
 ![alt text](image.png)
 - Um resumo do que o seu **App de Finanças Pessoais** faz;  
